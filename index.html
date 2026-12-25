@@ -18,7 +18,15 @@ h1,h2{font-weight:800;line-height:1.15;color:var(--card)}
 .tiket.on{background:var(--line)}
 #nanti{width:100%;font:inherit;background:none;color:var(--t);border:2px solid var(--t);border-radius:14px;padding:.6rem;cursor:pointer}
 #k{color:var(--card);font-weight:800}
-@media(prefers-reduced-motion:reduce){.rel span{animation:none}}
+.terbang span{position:fixed;bottom:-3rem;font-size:2rem;pointer-events:none;animation:naik 9s linear infinite}
+.terbang span:nth-child(1){left:2%}
+.terbang span:nth-child(2){left:88%;animation-delay:1.5s}
+.terbang span:nth-child(3){left:20%;animation-delay:3s}
+.terbang span:nth-child(4){left:70%;animation-delay:4.5s}
+.terbang span:nth-child(5){left:45%;animation-delay:6s}
+.terbang span:nth-child(6){left:92%;animation-delay:7.5s}
+@keyframes naik{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.rel span{animation:none}.terbang{display:none}}
 </style></head><body><main>
 <div class="rel" aria-hidden="true"><span>🚃🚃🚃💨</span></div>
 <h1>perhatian perhatiann, kereta minta maaf dari ndutt udah tiba 📢</h1>
@@ -26,6 +34,10 @@ h1,h2{font-weight:800;line-height:1.15;color:var(--card)}
 <p>maaf yaa cintahh, kemaren aku ga kasi penjelasan, jadinya kamu anggep kemana” dan kita miskom.</p>
 <p>aku bukan gamau transuman. tempat yg kamu mau itu jauh dari stasiun bogor, ongkosnya tetep banyak, jadi aku mikirnya mending motoran dari rumah.</p>
 <p>kamu udah semangat sampe checkout rok 🥺 maaf yaa udah bikin sedih.</p>
+<p>aku tau kamu udah ngebayangin liburannya, mungkin sampe mikirin mau foto di mana pake rok barunya hehee. makanya aku ga mau wacana kita jadi wacana doang.</p>
+<p>lain kali kalo aku ada yg bikin ragu, aku jelasin dulu alesannyaa, trs kita cari jalannya bareng. ga langsung bilang gabisa.</p>
+<p>aku pengennya liburan kita isinya ketawa, jajan, foto”, trs pulangnya capek tapi seneng. bukan bt btan.</p>
+<p>kalo masih kesel juga gapapaa, bilang aja. ndutt dengerin kok 🤍</p>
 <p>kalo bisaa jangan sama temen duluu, sama aku ajaa. ga maksaa kok, cuma ngemis dikit hehee 👉👈</p>
 </div>
 <h2>pilih tiketnya, tujuan deket stasiun bogor 🌷</h2>
@@ -34,6 +46,7 @@ h1,h2{font-weight:800;line-height:1.15;color:var(--card)}
 <p id="r" aria-live="polite"></p>
 <a id="k" target="_blank" rel="noopener" hidden>kirim jawaban ke ndutt lewat WA</a>
 <p>lovee u sayangg ❤️🫶🏻</p>
+<div class="terbang" aria-hidden="true"><span>🌷</span><span>🐻</span><span>💐</span><span>🥺</span><span>💖</span><span>🎀</span></div>
 </main>
 <script>
 const ids=['ZSteV8Vt9','ZSteVDh3B','ZSteVCNNo','ZSteVyway'];
